@@ -18,9 +18,10 @@
     "streak"
   ],
   "hidden": [
-    "streak",
+    "buttons",
+    "stack",
     "about",
-    "stack"
+    "streak"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -28,16 +29,7 @@
     "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "cookie12",
-    "chips": [
-      {
-        "icon": "location_on",
-        "label": "Earth"
-      },
-      {
-        "icon": "code",
-        "label": "TypeScript · Python"
-      }
-    ]
+    "chips": []
   },
   "about": {
     "title": "About me",
@@ -107,7 +99,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": true
+    "showLanguages": false
   },
   "streak": {
     "title": "Streak",
