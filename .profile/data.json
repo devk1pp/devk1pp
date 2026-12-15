@@ -1,5 +1,5 @@
 {
- "key": "fc6267ce",
+ "key": "aa9c802d",
  "stars": 0,
  "contributions": 14,
  "repos": 1,
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
