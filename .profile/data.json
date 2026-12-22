@@ -1,8 +1,8 @@
 {
- "key": "abd1232",
+ "key": "227ed5ba",
  "stars": 0,
- "contributions": 14,
- "repos": 1,
+ "contributions": 16,
+ "repos": 2,
  "followers": 1,
  "languages": [],
  "days": [
@@ -87,11 +87,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -99,11 +103,20 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 2
  },
  "pins": [],
  "all": [
+  {
+   "name": "ruogram",
+   "url": "https://github.com/devk1pp/ruogram",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
   {
    "name": "devk1pp",
    "url": "https://github.com/devk1pp/devk1pp",
